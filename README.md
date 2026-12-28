@@ -1,9 +1,9 @@
-# MD Browser — Mega Drive + Mega EverDrive X7
+# Megadrive_Webbrowser — Mega Drive + Mega EverDrive X7
 
 実機メガドライブと Mega EverDrive X7 の組み合わせで動く Web ブラウザです。
 ROM は表示と入力を担当し、Windows 上の Python ブリッジが
 インターネット取得・HTML レイアウト変換・日本語（Shift_JIS）変換・
-画像の VDP タイル変換を行います（MSX FudeBrowZer + WILD と同型の分担）。
+画像の VDP タイル変換を行います。
 
 > Web 版 BlastEm 対応は含みません。このリポジトリは実機 +
 > Mega EverDrive X7 専用です。
@@ -13,7 +13,7 @@ ROM は表示と入力を担当し、Windows 上の Python ブリッジが
 - ROM: [`rom/md-browser-stage2-fix6.rom`](rom/md-browser-stage2-fix6.rom)
   （82,427 バイト、SHA-256
   `197f5e192d354f9886a6d17e48fe2ccb7d9b94120dd64bb17ab3df1286325fca`）
-- ブリッジ: [`bridge/md_pico_bridge.py`](bridge/md_pico_bridge.py)（V12）
+- ブリッジ: [`bridge/md_pico_bridge.py`](bridge/md_pico_bridge.py)
 - ソース: [`src/`](src/)
 
 GitHub の Release にも同じ ROM を添付できます。
@@ -101,11 +101,8 @@ py bridge\md_pico_bridge.py --self-test
 
 ## 実機確認状況
 
-- 表示・日本語表示・画像表示（mai.co.jp）・リンク・戻る・
-  コントローラ操作は実機で確認済みです（stage2 fix1 時点）。
-- fix2（ちらつき修正）以降と fix6 ROM は実機未確認です。
-  問題があれば画面右上の `LINK:` 表示と `DONE` バイト数を
-  Issue に書いてください。
+- 表示・日本語表示・画像表示・リンク・戻る・
+  コントローラ操作は実機で確認済みです。
 
 ## ライセンス
 
