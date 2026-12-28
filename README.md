@@ -5,9 +5,10 @@ ROM は表示と入力を担当し、Windows 上の Python ブリッジが
 インターネット取得・HTML レイアウト変換・日本語（Shift_JIS）変換・
 画像の VDP タイル変換を行います。
 
-多くの方が実機と周辺機器を所有していないと思いますので、Webアプリを用意しました。
-ダウンロードしたROMファイル(https://github.com/kazueda/BlastEm-EXT/raw/refs/heads/main/md-browser-stage2-fix10.rom))、Webアプリの「Load ROM」を選択してください。
-URLは、
+多くの方が実機と周辺機器を所有していないと思いますので、Webアプリのエミュレータを用意しました。
+ダウンロードしたROMファイル(https://github.com/kazueda/BlastEm-EXT/raw/refs/heads/main/md-browser-stage2-fix10.rom))を
+Webアプリの「Load ROM」で選択してください。
+エミュレータのURLは、
 https://kazueda.github.io/BlastEm-EXT/
 です。
 
