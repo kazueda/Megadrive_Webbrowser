@@ -6,8 +6,10 @@ ROM は表示と入力を担当し、Windows 上の Python ブリッジが
 画像の VDP タイル変換を行います。
 
 多くの方が実機と周辺機器を所有していないと思いますので、Webアプリのエミュレータを用意しました。
+
 ダウンロードしたエミュレータ用ROMファイル(https://github.com/kazueda/BlastEm-EXT/raw/refs/heads/main/md-browser-stage2-fix10.rom)
 をWebアプリの「Load ROM」で選択してください。
+
 エミュレータのURLは、
 https://kazueda.github.io/BlastEm-EXT/
 です。
