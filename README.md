@@ -5,9 +5,6 @@ ROM は表示と入力を担当し、Windows 上の Python ブリッジが
 インターネット取得・HTML レイアウト変換・日本語（Shift_JIS）変換・
 画像の VDP タイル変換を行います。
 
-> Web 版 BlastEm 対応は含みません。このリポジトリは実機 +
-> Mega EverDrive X7 専用です。
-
 ## ダウンロード
 
 - ROM: [`rom/md-browser-stage2-fix6.rom`](rom/md-browser-stage2-fix6.rom)
