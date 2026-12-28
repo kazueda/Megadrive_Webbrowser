@@ -12,16 +12,6 @@ ROM は表示と入力を担当し、Windows 上の Python ブリッジが
 https://kazueda.github.io/BlastEm-EXT/
 です。
 
-## ダウンロード
-
-- ROM: [`rom/md-browser-stage2-fix6.rom`](rom/md-browser-stage2-fix6.rom)
-  （82,427 バイト、SHA-256
-  `197f5e192d354f9886a6d17e48fe2ccb7d9b94120dd64bb17ab3df1286325fca`）
-- ブリッジ: [`bridge/md_pico_bridge.py`](bridge/md_pico_bridge.py)
-- ソース: [`src/`](src/)
-
-GitHub の Release にも同じ ROM を添付できます。
-
 ## 必要なもの
 
 - メガドライブ実機
